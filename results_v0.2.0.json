@@ -1,0 +1,224 @@
+{
+  "primary": {
+    "metrics": {
+      "B_plus": {
+        "peak": 0.2996247626862386,
+        "final_err": 0.02814916657078765,
+        "recovery_time": 57.0,
+        "recovery_rate": 1.0
+      },
+      "B_minus": {
+        "peak": 0.3004781741241911,
+        "final_err": 0.02753769199437507,
+        "recovery_time": 56.0,
+        "recovery_rate": 1.0
+      },
+      "perm": [
+        {
+          "peak": 0.2996247626862386,
+          "final_err": 0.02814916657078765,
+          "recovery_time": 57.0,
+          "recovery_rate": 1.0,
+          "w_corr_final": 0.027848566274208328
+        },
+        {
+          "peak": 0.2996228564821465,
+          "final_err": 0.02833564705607675,
+          "recovery_time": 56.0,
+          "recovery_rate": 1.0,
+          "w_corr_final": 0.027803605023556978
+        },
+        {
+          "peak": 0.29952912658353814,
+          "final_err": 0.028048260967873433,
+          "recovery_time": 56.0,
+          "recovery_rate": 1.0,
+          "w_corr_final": 0.02782931277928484
+        }
+      ],
+      "taus": {
+        "0.02": {
+          "tau": 46.64206348765032,
+          "r2": 0.998149591209677,
+          "plateau": 0.02779679417007638,
+          "tau_eta": 0.9328412697530064
+        },
+        "0.05": {
+          "tau": 18.549681632309323,
+          "r2": 0.9978766377611895,
+          "plateau": 0.0278744358878023,
+          "tau_eta": 0.9274840816154661
+        },
+        "0.1": {
+          "tau": 8.956471342038258,
+          "r2": 0.9975685788699336,
+          "plateau": 0.027932440585846832,
+          "tau_eta": 0.8956471342038258
+        }
+      },
+      "dual_first": {
+        "peak": 0.29966783260225505,
+        "final_err": 0.02744920730722044,
+        "recovery_time": 57.0,
+        "recovery_rate": 1.0
+      },
+      "dual_second": {
+        "peak": 0.04429550876114046,
+        "final_err": 0.027624803848693178,
+        "recovery_time": 0.0,
+        "recovery_rate": 1.0
+      },
+      "single_first": {
+        "peak": 0.2996247626862386,
+        "final_err": 0.027449207303589726,
+        "recovery_time": 57.0,
+        "recovery_rate": 1.0
+      },
+      "single_second": {
+        "peak": 0.29863136805795815,
+        "final_err": 0.027624804961286817,
+        "recovery_time": 56.0,
+        "recovery_rate": 1.0
+      },
+      "anchors": {
+        "0.0": {
+          "peak": 1.0144725220509545,
+          "final_err": 1.0001782450549297,
+          "recovery_time": 550.0,
+          "recovery_rate": 0.0
+        },
+        "0.25": {
+          "peak": 0.7623100342661686,
+          "final_err": 0.7498660804111185,
+          "recovery_time": 550.0,
+          "recovery_rate": 0.0
+        },
+        "0.5": {
+          "peak": 0.5142245973154692,
+          "final_err": 0.4998034360500647,
+          "recovery_time": 550.0,
+          "recovery_rate": 0.0
+        },
+        "0.75": {
+          "peak": 0.2688745951161625,
+          "final_err": 0.24951319745043687,
+          "recovery_time": 550.0,
+          "recovery_rate": 0.0
+        }
+      },
+      "B_sweep": {
+        "0.3": {
+          "peak": 0.10840353653522854,
+          "final_err": 0.09338623109350369,
+          "recovery_time": 550.0,
+          "recovery_rate": 0.0,
+          "w0_pred": 0.3110584451825894,
+          "plateau_pred": 0.09331753355477682
+        },
+        "0.6": {
+          "peak": 0.1949072225055245,
+          "final_err": 0.12535702260720238,
+          "recovery_time": 550.0,
+          "recovery_rate": 0.0,
+          "w0_pred": 0.21139582320573763,
+          "plateau_pred": 0.12683749392344257
+        },
+        "0.7": {
+          "peak": 0.2225406247590182,
+          "final_err": 0.1047038423520278,
+          "recovery_time": 550.0,
+          "recovery_rate": 0.0,
+          "w0_pred": 0.15256861345314723,
+          "plateau_pred": 0.10679802941720305
+        },
+        "0.8": {
+          "peak": 0.2491300620561056,
+          "final_err": 0.07467437286091415,
+          "recovery_time": 550.0,
+          "recovery_rate": 0.0,
+          "w0_pred": 0.09573677929667464,
+          "plateau_pred": 0.07658942343733971
+        },
+        "0.9": {
+          "peak": 0.2750909589032018,
+          "final_err": 0.0475069625546641,
+          "recovery_time": 550.0,
+          "recovery_rate": 0.484375,
+          "w0_pred": 0.05417372644485427,
+          "plateau_pred": 0.04875635380036884
+        },
+        "1.0": {
+          "peak": 0.2996247626862386,
+          "final_err": 0.02814916657078765,
+          "recovery_time": 57.0,
+          "recovery_rate": 1.0,
+          "w0_pred": 0.028726495803144264,
+          "plateau_pred": 0.028726495803144264
+        },
+        "1.5": {
+          "peak": 0.4141919324347617,
+          "final_err": 0.001451072789579918,
+          "recovery_time": 17.0,
+          "recovery_rate": 1.0,
+          "w0_pred": 0.0005897716030390598,
+          "plateau_pred": 0.0008846574045585896
+        }
+      }
+    },
+    "claims": {
+      "S1_sign": true,
+      "S2_permutation": true,
+      "S3_tau_law": true,
+      "S4_context_savings": true,
+      "S5_anchor": true,
+      "S6_B_threshold": true
+    },
+    "pass": "6/6",
+    "exploratory": {
+      "anchor_reweighted_common": {
+        "peak": 0.9952600103106767,
+        "final_err": 0.9823278256515529,
+        "recovery_time": 550.0,
+        "recovery_rate": 0.0
+      },
+      "cue_delay_5": {
+        "first": {
+          "peak": 0.32190640964496764,
+          "final_err": 0.02744922616354203,
+          "recovery_time": 62.0,
+          "recovery_rate": 1.0
+        },
+        "second": {
+          "peak": 0.29891184573656193,
+          "final_err": 0.027624804023390313,
+          "recovery_time": 13.0,
+          "recovery_rate": 1.0
+        }
+      },
+      "cue_delay_20": {
+        "first": {
+          "peak": 0.30802128249945826,
+          "final_err": 0.027449314221166636,
+          "recovery_time": 77.0,
+          "recovery_rate": 1.0
+        },
+        "second": {
+          "peak": 0.2986205919137577,
+          "final_err": 0.0276248049980551,
+          "recovery_time": 57.0,
+          "recovery_rate": 1.0
+        }
+      },
+      "sign_sigma0_max_negation_resid": 0.0
+    }
+  },
+  "robustness_claims": {
+    "S1_sign": true,
+    "S2_permutation": true,
+    "S3_tau_law": true,
+    "S4_context_savings": true,
+    "S5_anchor": true,
+    "S6_B_threshold": true
+  },
+  "robustness_pass": "6/6"
+}

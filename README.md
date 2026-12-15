@@ -31,6 +31,28 @@ writing. Metaphor only — no neuroscience, spaceflight, or clinical claim.
 See `prereg_v0.1.0.md` (frozen before measuring), `results_v0.1.0.md/.json`.
 Run: `python run_v010.py`, tests: `pytest test_recalibration.py`.
 
-Next by value (v0.2.0): asymptote-corrected tau claim, B-threshold law
-(beta*B^2 critical), context-memory weights for true savings, anchor channel
-strength vs common-mode.
+## Measured (v0.2.0, 6/6 symmetry claims PASS; v0.1.0 stays 4/6)
+
+Recalibration is symmetry breaking; every failure mode is an unbroken
+symmetry. Prereg frozen first (`prereg_v0.2.0.md`), robustness seeds agree.
+
+- Sign symmetry: +B and -B recalibrate identically (peak 0.300 both; at
+  sigma=0 traces are exact negations). Permutation symmetry: which
+  channel is corrupted does not matter (peak/rec/final weight equal).
+- Tau law (C1 corrected form): recovery is exponential to a plateau,
+  tau = 46.6/18.5/9.0 at eta .02/.05/.10, R^2 >= 0.998, tau*eta ~ 0.9.
+- Savings need broken return-symmetry: context-tagged dual weight sets
+  meet the original C4 bars (peak2 0.044 vs 0.300, rec2 0 vs 57);
+  single-set control shows no savings (peak2 0.299). Cue delay kills it.
+- Anchor breaks common-mode proportionally: final err = (1-f)B exactly
+  for anchor floor f = .25/.50/.75; a merely reweighted anchor is
+  punished by disagreement learning (final err 0.982) — it must be
+  privileged, not voted on.
+- B-threshold is a fixed point: plateau err = w0(B)B predicted within
+  0.002 across B = 0.3-1.5; recovery 0 below B ~ 0.9, 1.000 above.
+
+See `results_v0.2.0.md/.json`. Run: `python run_v020.py`,
+tests: `pytest test_recalibration.py test_recalibration_v020.py` (16).
+
+Next by value: learned (not given) context cue, anchor bias tolerance,
+two corrupted channels vs one anchor, savings vs cue-delay law.

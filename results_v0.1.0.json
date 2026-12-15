@@ -1,0 +1,265 @@
+{
+  "primary": {
+    "metrics": {
+      "base": {
+        "peak": 0.30073032380516984,
+        "final_err": 0.02707272970520576,
+        "recovery_time": 57.0,
+        "recovery_rate": 1.0
+      },
+      "tau": 667.3907581063614,
+      "fit_r2": 0.2895792679034206,
+      "tau_eta002": 313.99787091849873,
+      "tau_eta010": 1270.226115204518,
+      "fixed": {
+        "peak": 0.34728647477744806,
+        "final_err": 0.333133247945679,
+        "recovery_time": 550.0,
+        "recovery_rate": 0.0
+      },
+      "common": {
+        "peak": 1.0139548998450811,
+        "final_err": 0.9998003531966865,
+        "recovery_time": 550.0,
+        "recovery_rate": 0.0
+      },
+      "independent": {
+        "peak": 0.7664418388972112,
+        "final_err": 0.7495340552840675,
+        "recovery_time": 550.0,
+        "recovery_rate": 0.0
+      },
+      "first": {
+        "peak": 0.30073032380516984,
+        "final_err": 0.027837595244816205,
+        "recovery_time": 57.0,
+        "recovery_rate": 1.0
+      },
+      "second": {
+        "peak": 0.2988400111252387,
+        "final_err": 0.027672189508758466,
+        "recovery_time": 58.0,
+        "recovery_rate": 1.0
+      },
+      "delay2": {
+        "peak": 0.6402101895133181,
+        "final_err": 0.027149725602581425,
+        "recovery_time": 413.5,
+        "recovery_rate": 0.703125
+      },
+      "delay1_alpha12": {
+        "peak": 8.772151401657972e+21,
+        "final_err": 3.5880918251651976e+20,
+        "recovery_time": 550.0,
+        "recovery_rate": 0.0
+      },
+      "imagery": {
+        "peak": 0.21526959319748404,
+        "final_err": 0.01778990901474411,
+        "recovery_time": 30.0,
+        "recovery_rate": 1.0
+      },
+      "w0_final": 0.027753057930744594
+    },
+    "claims": {
+      "C1": false,
+      "C2": true,
+      "C3": true,
+      "C4": false,
+      "C5": true,
+      "C6": true
+    },
+    "pass": "4/6",
+    "sweeps": {
+      "eta": [
+        {
+          "eta": 0.01,
+          "peak": 0.32612668243931986,
+          "final_err": 0.02871827293557223,
+          "recovery_time": 289.0,
+          "recovery_rate": 1.0
+        },
+        {
+          "eta": 0.02,
+          "peak": 0.31810386463150786,
+          "final_err": 0.027118166595833285,
+          "recovery_time": 143.0,
+          "recovery_rate": 1.0
+        },
+        {
+          "eta": 0.05,
+          "peak": 0.30073032380516984,
+          "final_err": 0.02707272970520576,
+          "recovery_time": 57.0,
+          "recovery_rate": 1.0
+        },
+        {
+          "eta": 0.1,
+          "peak": 0.28244078679534634,
+          "final_err": 0.02722508634413144,
+          "recovery_time": 28.0,
+          "recovery_rate": 1.0
+        },
+        {
+          "eta": 0.2,
+          "peak": 0.2554157913881733,
+          "final_err": 0.02727057183012683,
+          "recovery_time": 14.0,
+          "recovery_rate": 1.0
+        }
+      ],
+      "B": [
+        {
+          "B": 0.3,
+          "peak": 0.10788818774359157,
+          "final_err": 0.09291529190342776,
+          "recovery_time": 550.0,
+          "recovery_rate": 0.0
+        },
+        {
+          "B": 0.6,
+          "peak": 0.1938676613444008,
+          "final_err": 0.12467726284004826,
+          "recovery_time": 550.0,
+          "recovery_rate": 0.0
+        },
+        {
+          "B": 1.0,
+          "peak": 0.30073032380516984,
+          "final_err": 0.02707272970520576,
+          "recovery_time": 57.0,
+          "recovery_rate": 1.0
+        },
+        {
+          "B": 1.5,
+          "peak": 0.41580930217117323,
+          "final_err": 0.0013717980591308671,
+          "recovery_time": 17.0,
+          "recovery_rate": 1.0
+        }
+      ],
+      "sigma": [
+        {
+          "sigma": 0.0,
+          "peak": 0.29868394382908786,
+          "final_err": 0.028726495820320063,
+          "recovery_time": 52.0,
+          "recovery_rate": 1.0
+        },
+        {
+          "sigma": 0.03,
+          "peak": 0.299078772652849,
+          "final_err": 0.028424567933244785,
+          "recovery_time": 52.0,
+          "recovery_rate": 1.0
+        },
+        {
+          "sigma": 0.1,
+          "peak": 0.30073032380516984,
+          "final_err": 0.02707272970520576,
+          "recovery_time": 57.0,
+          "recovery_rate": 1.0
+        },
+        {
+          "sigma": 0.3,
+          "peak": 0.30886391752660514,
+          "final_err": 0.019450333888304604,
+          "recovery_time": 69.0,
+          "recovery_rate": 1.0
+        }
+      ],
+      "delay": [
+        {
+          "delay": 0,
+          "peak": 0.30073032380516984,
+          "final_err": 0.02707272970520576,
+          "recovery_time": 57.0,
+          "recovery_rate": 1.0
+        },
+        {
+          "delay": 1,
+          "peak": 0.4621283006743049,
+          "final_err": 0.027187424593973122,
+          "recovery_time": 62.0,
+          "recovery_rate": 1.0
+        },
+        {
+          "delay": 2,
+          "peak": 0.6402101895133181,
+          "final_err": 0.027149725602581425,
+          "recovery_time": 413.5,
+          "recovery_rate": 0.703125
+        },
+        {
+          "delay": 3,
+          "peak": 159215551839997.66,
+          "final_err": 21453403281025.38,
+          "recovery_time": 550.0,
+          "recovery_rate": 0.0
+        }
+      ],
+      "N": [
+        {
+          "N": 8,
+          "peak": 0.30514929637366306,
+          "final_err": 0.028110315147266425,
+          "recovery_time": 104.5,
+          "recovery_rate": 1.0
+        },
+        {
+          "N": 64,
+          "peak": 0.30073032380516984,
+          "final_err": 0.02707272970520576,
+          "recovery_time": 57.0,
+          "recovery_rate": 1.0
+        },
+        {
+          "N": 256,
+          "peak": 0.2990908450494832,
+          "final_err": 0.027585378616954537,
+          "recovery_time": 53.0,
+          "recovery_rate": 1.0
+        }
+      ],
+      "alpha": [
+        {
+          "alpha": 0.3,
+          "peak": 0.26327580493618297,
+          "final_err": 0.027271352981409792,
+          "recovery_time": 54.0,
+          "recovery_rate": 1.0
+        },
+        {
+          "alpha": 0.6,
+          "peak": 0.30073032380516984,
+          "final_err": 0.02707272970520576,
+          "recovery_time": 57.0,
+          "recovery_rate": 1.0
+        },
+        {
+          "alpha": 1.0,
+          "peak": 0.33473388310631613,
+          "final_err": 0.0272008430273289,
+          "recovery_time": 66.0,
+          "recovery_rate": 1.0
+        },
+        {
+          "alpha": 1.2,
+          "peak": 0.39971348956511243,
+          "final_err": 0.027222107046853877,
+          "recovery_time": 72.5,
+          "recovery_rate": 1.0
+        }
+      ]
+    }
+  },
+  "robustness_claims": {
+    "C1": false,
+    "C2": true,
+    "C3": true,
+    "C4": false,
+    "C5": true,
+    "C6": true
+  },
+  "robustness_pass": "4/6"
+}
